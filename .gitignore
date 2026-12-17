@@ -36,3 +36,7 @@ Temporary Items
 
 
 .vscode/
+
+# Local scratch files
+.scratchpad/
+.playwright-mcp/

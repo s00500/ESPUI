@@ -61,7 +61,7 @@ bool Control::MarshalControl(JsonObject & _item,
 
     bool ControlIsFragmented = false;
     // create a new item in the response document
-    JsonObject & item = _item;
+    JsonObject item = _item;
 
     // how much space do we expect to use?
     uint32_t ValueMarshaledLength   = (value.length() - StartingOffset) * JsonMarshalingRatio;
